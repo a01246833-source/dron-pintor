@@ -1,0 +1,25 @@
+# Entorno virtual de Python
+venv/
+.venv/
+env/
+/venv/
+/.venv/
+/env/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivo de pesos grande (opcional, pero recomendado para evitar subir 22MB de binario)
+# Si deseas subirlo, simplemente comenta la siguiente linea anteponiendo un '#'
+MobileNetSSD_deploy.caffemodel
+
+# Archivos temporales o del sistema operativo
+.DS_Store
+.DS_Store?
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
